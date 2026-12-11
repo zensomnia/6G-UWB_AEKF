@@ -275,6 +275,6 @@ if __name__ == "__main__":
         ax.text(bar.get_x() + bar.get_width()/2, bar.get_height() + 0.1,
                 f'{bar.get_height():.2f}', ha='center', va='bottom', fontsize=8)
 
-    plt.tight_layout()
+    plt.tight_layout(w_pad=3.0, h_pad=3.5, rect=[0, 0, 1, 0.96])
     save_figure(fig, 'baseline_comparison.png')
     plt.show()

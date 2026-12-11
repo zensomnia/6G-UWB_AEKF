@@ -1,0 +1,391 @@
+{
+  "module1_ablation_sensitivity": {
+    "ablation_mc30": {
+      "raw_6g": {
+        "overall_mean": 6.279,
+        "overall_std": 0.732,
+        "nlos_mean": 11.858,
+        "nlos_std": 1.385
+      },
+      "std_ekf": {
+        "overall_mean": 4.828,
+        "overall_std": 0.53,
+        "nlos_mean": 9.042,
+        "nlos_std": 0.979
+      },
+      "aekf_6g_only": {
+        "overall_mean": 3.026,
+        "overall_std": 0.837,
+        "nlos_mean": 5.37,
+        "nlos_std": 1.385
+      },
+      "static_ekf_uwb": {
+        "overall_mean": 0.692,
+        "overall_std": 0.062,
+        "nlos_mean": 1.288,
+        "nlos_std": 0.117
+      },
+      "aekf_oracle": {
+        "overall_mean": 0.32,
+        "overall_std": 0.095,
+        "nlos_mean": 0.573,
+        "nlos_std": 0.188
+      },
+      "aekf_prior": {
+        "overall_mean": 0.32,
+        "overall_std": 0.095,
+        "nlos_mean": 0.573,
+        "nlos_std": 0.188
+      }
+    },
+    "sector_agreement_rate": 100.0,
+    "sensitivity_grid": {
+      "mu_b_list": [
+        2.0,
+        5.0,
+        10.0,
+        20.0,
+        35.0
+      ],
+      "d_sep_list": [
+        10.0,
+        20.0,
+        40.0,
+        60.0,
+        90.0
+      ],
+      "nlos_rmse_overall": [
+        [
+          0.343,
+          0.645,
+          0.791,
+          0.824,
+          0.839
+        ],
+        [
+          0.288,
+          0.591,
+          0.791,
+          0.835,
+          0.857
+        ],
+        [
+          0.255,
+          0.562,
+          0.789,
+          0.854,
+          0.889
+        ],
+        [
+          0.226,
+          0.439,
+          0.671,
+          0.77,
+          0.834
+        ],
+        [
+          0.23,
+          0.507,
+          0.852,
+          0.994,
+          1.082
+        ]
+      ],
+      "nlos_rmse_lateral": [
+        [
+          0.341,
+          0.644,
+          0.789,
+          0.822,
+          0.838
+        ],
+        [
+          0.285,
+          0.589,
+          0.79,
+          0.834,
+          0.855
+        ],
+        [
+          0.252,
+          0.561,
+          0.787,
+          0.853,
+          0.888
+        ],
+        [
+          0.223,
+          0.437,
+          0.669,
+          0.768,
+          0.833
+        ],
+        [
+          0.226,
+          0.506,
+          0.851,
+          0.993,
+          1.081
+        ]
+      ],
+      "nlos_rmse_radial": [
+        [
+          0.041,
+          0.045,
+          0.044,
+          0.043,
+          0.042
+        ],
+        [
+          0.042,
+          0.044,
+          0.043,
+          0.042,
+          0.042
+        ],
+        [
+          0.041,
+          0.045,
+          0.044,
+          0.043,
+          0.042
+        ],
+        [
+          0.04,
+          0.039,
+          0.039,
+          0.039,
+          0.039
+        ],
+        [
+          0.04,
+          0.039,
+          0.04,
+          0.04,
+          0.039
+        ]
+      ]
+    }
+  },
+  "module2_multi_environments": {
+    "env1_markov_urban": {
+      "raw_rmse": 19.744,
+      "sekf_rmse": 14.556,
+      "aekf_rmse": 0.376,
+      "los_ratio": 0.363,
+      "mod_nlos_ratio": 0.467,
+      "deep_nlos_ratio": 0.17
+    },
+    "env2_intersection": {
+      "raw_rmse": 12.613,
+      "sekf_rmse": 9.938,
+      "aekf_rmse": 1.934,
+      "sector_switches": 1
+    },
+    "env3_tunnel_20s": {
+      "sekf_tunnel_rmse": 33.081,
+      "aekf_tunnel_total_rmse": 2.019,
+      "aekf_tunnel_radial_rmse": 0.108,
+      "aekf_tunnel_lateral_rmse": 2.017
+    },
+    "env4_highway_maneuver": {
+      "sekf_rmse": 11.827,
+      "cv_aekf_fixed_q_rmse": 0.769,
+      "cv_aekf_maneuver_peak": 1.702,
+      "adaptive_qr_aekf_rmse": 0.443,
+      "adaptive_qr_maneuver_peak": 1.175
+    }
+  },
+  "module3_non_ideal_conditions": {
+    "ego_uncertainty": {
+      "pos_stds": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "hdg_stds_deg": [
+        0.0,
+        2.0,
+        5.0,
+        10.0
+      ],
+      "naive_rmse": {
+        "0.0": [
+          0.317,
+          0.322,
+          0.358,
+          0.509,
+          1.872
+        ],
+        "2.0": [
+          0.345,
+          0.346,
+          0.381,
+          0.541,
+          1.987
+        ],
+        "5.0": [
+          0.429,
+          0.428,
+          0.46,
+          0.623,
+          2.177
+        ],
+        "10.0": [
+          0.64,
+          0.639,
+          0.671,
+          0.854,
+          2.787
+        ]
+      },
+      "compensated_rmse": {
+        "0.0": [
+          0.317,
+          0.377,
+          0.457,
+          0.511,
+          0.659
+        ],
+        "2.0": [
+          0.355,
+          0.398,
+          0.465,
+          0.515,
+          0.657
+        ],
+        "5.0": [
+          0.416,
+          0.434,
+          0.477,
+          0.521,
+          0.656
+        ],
+        "10.0": [
+          0.457,
+          0.461,
+          0.489,
+          0.53,
+          0.655
+        ]
+      }
+    },
+    "corrupted_uwb": {
+      "original_aekf_rmse": 3.482,
+      "original_aekf_peak": 13.957,
+      "dual_channel_aekf_rmse": 0.333,
+      "dual_channel_aekf_peak": 1.028
+    }
+  },
+  "module4_cooperative_v2v": {
+    "distances": [
+      15.0,
+      30.0,
+      50.0,
+      75.0,
+      100.0
+    ],
+    "gdop": {
+      "single_ego": [
+        10.07,
+        21.83,
+        37.53,
+        57.17,
+        76.81
+      ],
+      "coop_2veh": [
+        2.43,
+        4.52,
+        7.42,
+        11.07,
+        14.73
+      ],
+      "coop_3veh": [
+        1.15,
+        1.95,
+        3.12,
+        4.61,
+        6.12
+      ]
+    },
+    "nlos_rmse_total": {
+      "single_ego": [
+        0.42,
+        0.865,
+        1.136,
+        1.27,
+        1.328
+      ],
+      "coop_2veh": [
+        0.095,
+        0.165,
+        0.279,
+        0.441,
+        0.604
+      ],
+      "coop_3veh": [
+        0.056,
+        0.085,
+        0.128,
+        0.186,
+        0.252
+      ]
+    },
+    "nlos_rmse_lateral": {
+      "single_ego": [
+        0.418,
+        0.863,
+        1.135,
+        1.269,
+        1.327
+      ],
+      "coop_2veh": [
+        0.086,
+        0.16,
+        0.276,
+        0.439,
+        0.602
+      ],
+      "coop_3veh": [
+        0.047,
+        0.08,
+        0.125,
+        0.184,
+        0.251
+      ]
+    }
+  },
+  "module5_3d_extension": {
+    "raw_6g_3d_rmse": 13.969,
+    "coplanar_3d_rmse": 1.09,
+    "coplanar_z_rmse": 0.983,
+    "coplanar_z_peak": 2.304,
+    "noncoplanar_3d_rmse": 0.634,
+    "noncoplanar_z_rmse": 0.537,
+    "noncoplanar_z_peak": 1.479
+  },
+  "module6_latency_us": {
+    "Std EKF (2D)": {
+      "mean_us": 14.82,
+      "p99_us": 19.55
+    },
+    "Original AEKF (2 Anchors)": {
+      "mean_us": 41.32,
+      "p99_us": 50.54
+    },
+    "Enhanced Dual-Gate AEKF": {
+      "mean_us": 49.16,
+      "p99_us": 58.67
+    },
+    "Coop 3-Vehicle AEKF (6 Anchors)": {
+      "mean_us": 80.93,
+      "p99_us": 92.72
+    },
+    "3D 6-DOF AEKF (4 Anchors)": {
+      "mean_us": 65.18,
+      "p99_us": 77.09
+    }
+  }
+}

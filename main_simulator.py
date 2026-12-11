@@ -203,6 +203,6 @@ ax.axhline(y=1.0, color='grey', linestyle='--', lw=1.0, label=r'$\alpha=1$ (no i
 ax.set_xlabel(XLABEL_TIME); ax.set_ylabel(r'$\alpha_k$')
 ax.set_title('Adaptive Covariance Inflation Factor'); ax.legend(fontsize=LEGEND_FONTSIZE); ax.grid(True)
 
-plt.tight_layout()
+plt.tight_layout(w_pad=1.5, h_pad=2.0, rect=[0, 0, 1, 0.95])
 save_figure(fig, 'AEKF_output.png')
 plt.show()

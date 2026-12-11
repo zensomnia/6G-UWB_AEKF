@@ -15,7 +15,7 @@ SEED = 42
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), '..', 'images')
 
 # ── Figure dimensions ──
-FIGSIZE_4PANEL = (14, 10)
+FIGSIZE_4PANEL = (10, 8)
 FIGSIZE_2PANEL = (14, 6)
 DPI = 300
 
